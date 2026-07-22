@@ -1,0 +1,7 @@
+interface:
+  display_name: "Gitee PR Splitter"
+  short_description: "Plan A-Uisic YANG Gitee PR splits."
+  default_prompt: "Use $gitee-pr-splitter to run the A-Uisic YANG PR planning workflow from D:\\Code\\PR\\a-usic and prepare local review branches only."
+
+policy:
+  allow_implicit_invocation: true
